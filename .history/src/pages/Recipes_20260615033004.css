@@ -1,0 +1,27 @@
+.recipes-page {
+  background-image: url("https://th.bing.com/th/id/OIP.L_tJ-mn2jx0N6Ko92gRzbwHaFj?w=238&h=180&c=7&r=0&o=7&pid=1.7&rm=3");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  position: relative;
+}
+
+/* Voile sombre pour lisibilité */
+.recipes-page::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 0;
+}
+
+/* Pour que ton contenu reste visible */
+.recipes-content {
+  position: relative;
+  z-index: 1;
+}

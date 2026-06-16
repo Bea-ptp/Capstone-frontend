@@ -1,0 +1,13 @@
+:root {
+  --primary: #2563eb;
+  --accent: #f97316;
+  --secondary: #9333ea;
+  --bg: #f7f7f7;
+  --card: #ffffff;
+}
+
+body {
+  background: var(--bg);
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+}

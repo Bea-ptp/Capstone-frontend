@@ -1,89 +1,114 @@
-Software Development Capstone 
 
-1.	Project Idea 
-         Spices : A Web App that helps users discover recipes based on what they have at home or what they would like to try. Instead of looking endlessly for what to cook  Users can input their available  spices and the app recommends matching recipes, spices, spice blend and cooking techniques. The app also teaches users to create global flavors for Mediterranean mixes, curry masala, Caribbean jerk, columbo chicken, Pho, tiep boudien,  and more. 
+Project Proposal — Spice & Spoon
+Software Development Capstone  
+Author: Beatrice 
 
 
-2.	🎯 Target Audience 
-Spices is designed for : 
-Home cooks who want guidance  to explore new recipes 
-Beginners who want quick meal ideas based on what they already have;
-Young adults , students learning to cook on a budget
-Cultural food enthusiasts who want to explore global spices and spice blends . 
-People trying to reduce food waste by using what’s already in their pantry. 
+1. Project Idea 
+Spice and Spoon is a simple and friendly web app designed to help people figure out what to cook without spending hours searching online. 
 
-3.	⭐ Core  Features 
+With Spice and Spoon, users can enter the spices they already have at home, and the app recommends recipes that match those flavours. It also introduces users to global spice blends and cooking traditions-things like Mediterranean herb mixes, curry masala, Caribbean jerk seasoning, colombo, pho spices and more. 
 
-1.	Spice inventory 
-Users can add, remove the spices they have at home; 
-2.	Recipe Recommendation 
-The app suggests recipes based on the spices in the user’s inventory
-3.	Spice Blend Generator
-Show users how to combine their spices to create blend like : 
-Mediterranean herb mix, curry masala, jerk seasoning, columbo 
+ The goal is to make cooking feel easier, more creative, more fun, even for beginners. 
 
-4. Recipe Details Page 
-Includes : Ingredients, steps, Spice profile, cooking time, difficulty level
+ 2.Target Audience 
+ Spice & Spoon is meant for people who want cooking to feel less stressful and more inspiring:
 
-5.User Accounts
-Sign up, save favorite recipes, save custom spice blends
+. Home cooks who want new ideas
 
-6.	Search and Filters 
-Search by: spice, cuisine, difficulty, cooking time 
+. Beginners who don’t know where to start
 
-7.	Camera Integration 
-Users can take photos of their dishes or upload images for their 
+. Students and young adults cooking on a budget
 
-4.	🧰 Technology Stack 
-Frontend (Mobile App)
-•	React  Native or Next.js
-•	TailwindCSS or Chakra UI
-•	Axios for API calls
+. People who love exploring global flavors
+
+. Anyone trying to reduce food waste by using what they already have
+
+The app is intentionally simple and welcoming so that anyone can use it, even if they’re not confident in the kitchen yet.
+
+3. Core Features
+1. Spice Inventory
+Users can add, edit, or remove the spices they have at home.
+This becomes the base for recipe suggestions.
+
+2. Recipe Recommendations
+The app suggests recipes based on the spices in the user’s inventory.
+This helps users cook with what they already own.
+
+3. Spice Blend Generator (future feature)
+A fun educational tool that shows how to create blends like:
+
+.Mediterranean mix
+.Curry masala
+.Jerk seasoning
+.Colombo blend
+
+4. Recipe Details Page
+Each recipe includes:
+
+.Ingredients
+.Step-by-step instructions
+.Spice profile
+.Cooking time
+.Difficulty level
+
+5. User Accounts
+Users can log in, save their favorite recipes, and keep track of custom spice blends.
+
+6. Search and Filters
+Users can search by:
+
+.Spice
+.Cuisine
+.Difficulty
+.Cooking time
+
+7. Camera Integration (future feature)
+Users will eventually be able to upload photos of their dishes.
+
+4. Technology Stack
+Frontend (Web App)
+.React
+.React Router
+.CSS
+.Fetch API
 
 Backend
-Option A (JavaScript stack): local Only
-Local data persistence 
-Option B    Cloud Backend
-Supabase  
+.Node.js
+.Express
+.PostgreSQL
+.JWT Authentication
+.bcrypt
 
+Optional / Future Tools
+.Supabase (cloud storage)
+.Firebase (image upload)
 
-5.	System Architecture Overview 
+5. System Architecture Overview
+Frontend
+.UI pages (Home, Recipes, Spices, Favorites, Add/Edit forms)
+.Navigation
+.Search bar
+.Global background styling
 
-Frontend 
-•	UI screens 
-•	Navigation
-•	Camera Integration 
+Backend
+.REST API for recipes, spices, and authentication
+.PostgreSQL database
+.JWT-based authentication
+.CRUD operations
 
-Backend 
-•	Local storage  or  cloud database (Supabase) 
-•	Storage for images 
-•	Authentication 
-External Services 
-•	Camera 
-•	Image Picker 
+External Services
+.Camera / Image Picker (future)
+.Cloud storage (optional)
 
-
-
-
-
-
-
-
-
-6.	Cost Estimate 
-AsyncStorage	Free
-Supabase (optional)	Free tier
-Firebase (optional)	Free tier
-Deployment	Free
-Domain name (optional)	$10–$15/year
-Recipe API (optional)	$0–$10/month
-
-👉 $0 – $25 depending on optional services	
-
-	
-
-
-    
+6. Cost estimate 
+Component                          Cost 
+Local storage / PostgreSQL	       Free
+Supabase (optional)	               Free tier
+Firebase (optional)	               Free tier	
+Deployment	                       Free
+Domain name (optional)	           $10–$15/year
+Recipe API (optional)	           $0–$10/month    
 
 
  

@@ -1,0 +1,24 @@
+:root {
+  --primary: #2563eb;
+  --accent: #f97316;
+  --secondary: #9333ea;
+  --bg: #f7f7f7;
+  --card: #ffffff;
+}
+
+body {
+  background: var(--bg);
+  font-family: system-ui, sans-serif;
+  color: #1a1a1a;
+}
+.recipe-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.recipe-card {
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
